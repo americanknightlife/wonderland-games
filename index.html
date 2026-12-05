@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wonderland Games — Flower City Fortune</title>
+<meta name="description" content="Free browser word games from Wonderland, Rochester NY. Play Flower City Fortune right in your browser — adults 21 and older. No account, no tracking, no downloads.">
+<style>
+  :root{
+    --cream:#FFF8EC;--ink:#22301F;--ink-soft:#4A5A46;--green:#1F4D2E;
+    --leaf:#2F7A46;--terra:#A2411F;--gold:#F2B544;--line:#D9CDB6;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;background:
+      radial-gradient(circle at 12% 8%,rgba(242,181,68,.22),transparent 42%),
+      radial-gradient(circle at 88% 4%,rgba(232,116,154,.16),transparent 40%),
+      var(--cream);
+    color:var(--ink);font-family:Georgia,"Times New Roman",Times,serif;line-height:1.55;
+    min-height:100vh;display:flex;flex-direction:column;
+  }
+  header{background:var(--green);color:var(--cream);border-bottom:5px solid var(--gold);
+    padding:1rem clamp(1rem,4vw,2rem);display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+  header .flower{position:relative;display:inline-block;width:34px;height:34px;flex:0 0 auto}
+  header .flower i{position:absolute;left:50%;top:50%;width:12px;height:16px;margin:-16px 0 0 -6px;
+    background:#E8749A;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;transform-origin:50% 100%}
+  header .flower i:nth-child(1){transform:rotate(0)}header .flower i:nth-child(2){transform:rotate(60deg)}
+  header .flower i:nth-child(3){transform:rotate(120deg)}header .flower i:nth-child(4){transform:rotate(180deg)}
+  header .flower i:nth-child(5){transform:rotate(240deg)}header .flower i:nth-child(6){transform:rotate(300deg)}
+  header .flower b{position:absolute;left:50%;top:50%;width:13px;height:13px;margin:-6.5px 0 0 -6.5px;
+    background:var(--gold);border-radius:50%;border:2px solid #FFF3D4}
+  h1{font-size:clamp(1.1rem,4vw,1.5rem);margin:0}
+  h1 span{display:block;font-family:Arial,Helvetica,sans-serif;font-size:.7rem;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--gold);font-weight:normal}
+  main{width:100%;max-width:760px;margin:0 auto;padding:clamp(1.25rem,5vw,2.5rem) clamp(1rem,4vw,2rem);flex:1}
+  .age{display:inline-block;font-family:Arial,Helvetica,sans-serif;font-weight:bold;font-size:.8rem;
+    letter-spacing:.1em;background:var(--gold);color:#3B2A00;padding:.45rem .9rem;border-radius:999px;margin-bottom:1.25rem}
+  h2{font-size:clamp(1.6rem,6vw,2.4rem);color:var(--green);margin:0 0 .75rem;line-height:1.2}
+  p{font-family:Arial,Helvetica,sans-serif;color:var(--ink-soft);font-size:1rem;max-width:58ch}
+  .card{background:#fff;border:2px solid var(--line);border-radius:16px;padding:1.4rem;margin:1.5rem 0;
+    box-shadow:0 6px 20px rgba(34,48,31,.1)}
+  .card h3{margin:0 0 .5rem;color:var(--green);font-size:1.15rem}
+  .play{display:inline-flex;align-items:center;gap:.5rem;min-height:52px;padding:.85rem 1.6rem;
+    background:var(--leaf);color:#fff;text-decoration:none;border-radius:12px;font-weight:bold;
+    font-family:Arial,Helvetica,sans-serif;font-size:1.05rem;letter-spacing:.04em;
+    border:2px solid var(--green);transition:background .15s ease}
+  .play:hover{background:var(--green)}
+  .play:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+  ul{font-family:Arial,Helvetica,sans-serif;color:var(--ink-soft);padding-left:1.15rem}
+  li{margin:.35rem 0}
+  footer{background:#fff;border-top:2px solid var(--line);padding:1.25rem clamp(1rem,4vw,2rem);
+    font-family:Arial,Helvetica,sans-serif;font-size:.82rem;color:var(--ink-soft)}
+  footer p{font-size:.82rem;margin:.3rem 0;max-width:none}
+  footer strong{color:var(--ink)}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <span class="flower" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></span>
+  <h1>Wonderland Games<span>Rochester, New York</span></h1>
+</header>
+
+<main>
+  <span class="age">21+ ADULTS ONLY</span>
+  <h2>Play Flower City Fortune</h2>
+  <p>A short, friendly word-wheel puzzle for existing customers and staff of Wonderland.
+     Guess the hidden phrase one letter at a time, then take on an optional trivia question.</p>
+
+  <div class="card">
+    <h3>Flower City Fortune</h3>
+    <p>Five categories — Cannabis Basics, Terpenes &amp; Aromas, Label Literacy, Responsible Use,
+       and Rochester Clues. Works on phones and desktops, right in your browser.</p>
+    <p><a class="play" href="flower-city-fortune.html">Play now &rarr;</a></p>
+    <p style="font-size:.85rem;margin-bottom:0">No download, no account, no installation.</p>
+  </div>
+
+  <div class="card">
+    <h3>How it works</h3>
+    <ul>
+      <li>Pick letters from the on-screen wheel or just type on your keyboard.</li>
+      <li>Correct letters score points; six wrong guesses reveals the phrase.</li>
+      <li>Solve a puzzle and an optional short trivia question appears — always skippable.</li>
+      <li>Press <strong>New Round</strong> any time to reset and start again.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Good to know</h3>
+    <ul>
+      <li>The game stores no personal information and makes no analytics or tracking requests.</li>
+      <li>It offers no medical or wellness information and no dosage guidance.</li>
+      <li>Playing does not make anyone eligible to purchase cannabis.</li>
+      <li>Sound effects are off by default.</li>
+    </ul>
+  </div>
+</main>
+
+<footer>
+  <p><strong>21+ only.</strong> Do not play if you are under 21. This game does not encourage
+     consumption, intoxication, or increased use, and it contains no prizes, purchase prompts,
+     or product recommendations.</p>
+  <p><strong>Privacy:</strong> no personal information is stored, no cookies are set, and no
+     network or analytics requests are made beyond loading this page.</p>
+  <p><strong>Status:</strong> these games are not presented as legally approved or compliant.
+     Content should be reviewed by the dispensary's compliance lead before any public or
+     customer-facing use.</p>
+</footer>
+</body>
+</html>
